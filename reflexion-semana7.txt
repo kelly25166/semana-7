@@ -1,0 +1,9 @@
+Que una comunidad pueda registrar y consultar incidencias en una plataforma tecnológica es vital porque garantiza la transparencia, acelera la resolución de problemas al asignar responsables en tiempo real, y fomenta el empoderamiento ciudadano, transformando a los vecinos en participantes activos de la gestión local.Una infraestructura digital centralizada ofrece los siguientes beneficios clave:
+
+Trazabilidad y claridad: Permite conocer el estado exacto de una solicitud (en espera, en proceso, resuelta), evitando la incertidumbre y fortaleciendo la confianza en las administraciones.
+
+Datos precisos: Los usuarios pueden adjuntar evidencias exactas como fotos, descripciones y coordenadas de geolocalización.
+
+Mejora continua: El registro histórico de incidentes ayuda a identificar patrones y prevenir problemas recurrentes a futuro.
+
+Comunicación bidireccional: Facilita un canal de contacto directo, fluido y organizado entre los ciudadanos y las entidades a cargo.

@@ -1,0 +1,8 @@
+{
+  "tipo": "Ambiente",
+  "descripcion": "Acumulación de residuos en una zona comunitaria"
+}
+{
+  "tipo": "servicios publico energia",
+  "descripcion": "aumento el precio del recibo "
+}
